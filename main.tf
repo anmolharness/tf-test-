@@ -28,11 +28,4 @@ resource "harness_platform_environment" "account_env" {
   name       = "Account Env Anmol test"
   type       = "PreProduction"
   tags       = ["created-by:terraform"]
-  yaml = <<-EOT
-    environment:
-      identifier: account_env
-      name: Account Env
-      type: PreProduction
-      variables: []
-  EOT
 }
