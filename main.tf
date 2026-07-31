@@ -24,8 +24,8 @@ variable "harness_platform_api_key" {
 # Account-level Environment (NextGen)
 # No org_id / project_id set => created at account scope
 resource "harness_platform_environment" "account_env" {
-  identifier = "account_env"
-  name       = "Account Env"
+  identifier = "account_env_anmol"
+  name       = "Account Env Anmol"
   type       = "PreProduction"
   tags       = ["created-by:terraform"]
   yaml = <<-EOT
