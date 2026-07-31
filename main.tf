@@ -14,7 +14,7 @@ provider "harness" {
 variable "harness_account_id" {
   type        = string
   description = "Harness Account Identifier"
-  value = "AM8HCbDiTXGQNrTIhNl7qQ"
+  default = "AM8HCbDiTXGQNrTIhNl7qQ"
 }
 variable "harness_platform_api_key" {
   type        = string
